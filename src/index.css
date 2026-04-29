@@ -1,0 +1,72 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #05050f;
+  color: #ffffff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #05050f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(129, 140, 248, 0.15);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(129, 140, 248, 0.3);
+}
+
+::selection {
+  background: rgba(129, 140, 248, 0.2);
+  color: #fff;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Responsive nav */
+@media (max-width: 640px) {
+  .nav-desktop { display: none !important; }
+  .nav-mobile { display: block !important; }
+}
+
+@media (min-width: 641px) {
+  .nav-mobile { display: none !important; }
+}
+
+/* Responsive experience grid */
+@media (max-width: 600px) {
+  .exp-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Responsive hero */
+@media (max-width: 860px) {
+  .hero-grid {
+    grid-template-columns: 1fr !important;
+    padding-top: 7rem !important;
+  }
+  .hero-visual {
+    height: 360px !important;
+  }
+}
